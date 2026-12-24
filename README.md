@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Federico Campos | Portafolio Profesional</title>
+  <title>FACOE | Portafolio Profesional</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -350,7 +350,7 @@
   <header>
     <div class="container">
       <nav>
-        <div class="logo">Federico Campos</div>
+        <div class="logo"></div>
         <ul class="nav-links">
           <li><a href="#extracto">Extracto</a></li>
           <li><a href="#perfiles">Perfiles</a></li>
@@ -369,7 +369,6 @@
         <h1>Administración de empresas, marketing digital, desarrollo web e IA</h1>
         <p>Profesional independiente con más de 20 años de experiencia en ventas, administración y operaciones. Integro diseño web, gestión de redes sociales, campañas digitales y herramientas de IA generativa para optimizar procesos y resultados.</p>
         <div class="hero-actions">
-          <a href="https://www.linkedin.com/in/fedeacampos" target="_blank" rel="noopener noreferrer" class="btn btn-primary">LinkedIn</a>
           <a href="#perfiles" class="btn btn-secondary">Ver perfiles y servicios</a>
           <a href="#contacto" class="btn btn-secondary">Contacto directo</a>
         </div>
@@ -787,13 +786,9 @@
           <h2>Contacto</h2>
           <p>Disponible para proyectos remotos, consultoría, gestión operativa y colaboración digital.</p>
           <div class="contact-details">
-            <span>Tel: (506) 7266-9990</span>
-            <span>Correo: <a href="mailto:fcamposcr@hotmail.com">fcamposcr@hotmail.com</a></span>
-            <span><a href="https://www.linkedin.com/in/fedeacampos" target="_blank" rel="noopener noreferrer">linkedin.com/in/fedeacampos</a></span>
           </div>
           <div class="hero-actions" style="justify-content: center;">
-            <a href="mailto:fcamposcr@hotmail.com" class="btn btn-primary">Enviar correo</a>
-            <a href="https://www.linkedin.com/in/fedeacampos" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ver LinkedIn</a>
+            <a href="mailto:facoegames@gmail.com" class="btn btn-primary">Enviar correo</a>
           </div>
         </div>
       </div>
