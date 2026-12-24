@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -802,7 +802,7 @@
 
   <footer>
     <div class="container">
-      <p>&copy; 2026 Federico Campos · Costa Rica</p>
+      <p>&copy; 2026 FACOE · Costa Rica</p>
     </div>
   </footer>
 
