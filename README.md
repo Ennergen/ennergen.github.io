@@ -435,7 +435,7 @@
             <div class="role-item">
               <h4>1. Integración de Herramientas de IA</h4>
               <ul>
-                <li>Implementación de herramientas de IA generativa (ChatGPT, Gemini, Claude, entre otras) en flujos de trabajo.</li>
+                <li>Implementación de herramientas de IA generativa en flujos de trabajo.</li>
                 <li>Selección y configuración según cada proyecto.</li>
                 <li>Conexión con plataformas de productividad.</li>
               </ul>
@@ -451,8 +451,8 @@
             <div class="role-item">
               <h4>3. Prompting y Documentación</h4>
               <ul>
-                <li>Bibliotecas de prompts estructurados.</li>
-                <li>Guías prácticas y manuales de uso.</li>
+                <li>Creación de bibliotecas de prompts estructurados.</li>
+                <li>Elaboración de guías prácticas y manuales de uso.</li>
                 <li>Documentación de casos de uso y mejores prácticas.</li>
               </ul>
             </div>
@@ -461,7 +461,7 @@
               <ul>
                 <li>Formación de equipos en el uso práctico de IA.</li>
                 <li>Resolución de dudas y soporte en la transición.</li>
-                <li>Actualización continua en nuevas plataformas.</li>
+                <li>Fomento de la actualización continua en nuevas plataformas.</li>
               </ul>
             </div>
             <div class="role-item">
@@ -492,8 +492,8 @@
               <h4>8. Calidad y Seguridad</h4>
               <ul>
                 <li>Verificación de datos y control de respuestas generadas.</li>
-                <li>Mitigación de errores y alucinaciones.</li>
-                <li>Pautas de privacidad y uso seguro.</li>
+                <li>Mitigación de errores y alucinaciones en los modelos.</li>
+                <li>Definición de pautas de privacidad y uso seguro.</li>
               </ul>
             </div>
             <div class="role-item">
@@ -521,45 +521,62 @@
             <div class="role-item">
               <h4>2. Diseño Gráfico y Creativo</h4>
               <ul>
-                <li>Logotipos, folletos, tarjetas y materiales de marca.</li>
-                <li>Infografías, presentaciones y retoque fotográfico.</li>
+                <li>Diseño de logotipos, folletos, tarjetas de visita y otros materiales de marca.</li>
+                <li>Creación de infografías y elementos visuales para redes sociales.</li>
+                <li>Diseño de presentaciones y material de marketing.</li>
+                <li>Edición y retoque de fotografías.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>3. Escritura y Redacción</h4>
               <ul>
-                <li>Artículos, blogs, copywriting y guiones.</li>
-                <li>Corrección y edición de textos.</li>
+                <li>Redacción de artículos, blogs y contenido web.</li>
+                <li>Copywriting para anuncios y páginas de destino.</li>
+                <li>Creación de guiones para videos y podcasts.</li>
+                <li>Servicios de corrección y edición de textos.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>4. Marketing Digital</h4>
               <ul>
-                <li>Campañas en redes sociales, contenido, SEO y SEM.</li>
+                <li>Gestión de campañas de publicidad en redes sociales.</li>
+                <li>Desarrollo de estrategias de marketing de contenido.</li>
+                <li>SEO (optimización para motores de búsqueda) y SEM (marketing en motores de búsqueda).</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>5. Consultoría y Estrategia de Negocios</h4>
               <ul>
-                <li>Startups, análisis financiero, expansión y gestión de proyectos.</li>
+                <li>Asesoría en desarrollo de negocios y startups.</li>
+                <li>Análisis financiero y planificación.</li>
+                <li>Estrategias de expansión y desarrollo de mercado.</li>
+                <li>Consultoría en gestión de proyectos.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>6. Multimedia y Producción</h4>
               <ul>
-                <li>Video, motion graphics, podcasts, audio y fotografía.</li>
+                <li>Producción y edición de videos.</li>
+                <li>Creación de animaciones y motion graphics.</li>
+                <li>Producción de podcasts y edición de audio.</li>
+                <li>Fotografía profesional y edición de imágenes.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>7. Servicios Administrativos</h4>
+              <h4>7. Servicios Administrativos y Asistente Virtual</h4>
               <ul>
-                <li>Agendas, atención al cliente, bases de datos e informes.</li>
+                <li>Gestión de agendas y calendarios.</li>
+                <li>Atención al cliente y soporte administrativo.</li>
+                <li>Entrada de datos y gestión de bases de datos.</li>
+                <li>Preparación de informes y presentaciones.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>8. Gestión de Proyectos</h4>
+              <h4>8. Gestión de Proyectos y Coordinación</h4>
               <ul>
-                <li>Planificación, coordinación remota y presupuestos.</li>
+                <li>Planificación y seguimiento de proyectos.</li>
+                <li>Coordinación de equipos remotos y freelancers.</li>
+                <li>Gestión de recursos y presupuestos.</li>
               </ul>
             </div>
           </div>
@@ -571,49 +588,60 @@
             <div class="role-item">
               <h4>1. Diseño de Sitios Web</h4>
               <ul>
-                <li>Sitios personalizados, UI intuitiva y diseño responsivo.</li>
+                <li>Creación de sitios web personalizados y adaptados a las necesidades del cliente.</li>
+                <li>Diseño de interfaces de usuario (UI) intuitivas y atractivas.</li>
+                <li>Diseño responsivo que garantiza una buena visualización en dispositivos móviles y de escritorio.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>2. Diseño Gráfico</h4>
               <ul>
-                <li>Logotipos, banners, iconos y gráficos web.</li>
+                <li>Creación de elementos gráficos, como logotipos, banners, iconos, y otros elementos visuales.</li>
+                <li>Diseño de imágenes y gráficos personalizados para el contenido del sitio web.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>3. Experiencia de Usuario (UX)</h4>
+              <h4>3. Optimización de la Experiencia de Usuario (UX)</h4>
               <ul>
-                <li>Investigación, perfiles, journey maps y usabilidad.</li>
+                <li>Investigación de usuarios y creación de perfiles y journey maps.</li>
+                <li>Implementación de prácticas de diseño centradas en el usuario para mejorar la usabilidad y la experiencia general del sitio.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>4. Desarrollo Front-End</h4>
               <ul>
-                <li>HTML, CSS, JavaScript, animaciones y compatibilidad.</li>
+                <li>Codificación del diseño utilizando HTML, CSS y JavaScript.</li>
+                <li>Implementación de animaciones y efectos interactivos.</li>
+                <li>Asegurarse de que el diseño sea compatible con diferentes navegadores y dispositivos.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>5. Integración con CMS</h4>
               <ul>
-                <li>WordPress, Joomla o Drupal y personalización de temas.</li>
+                <li>Configuración e implementación de sistemas de gestión de contenido (CMS) como WordPress, Joomla, o Drupal.</li>
+                <li>Personalización de temas y plantillas de CMS para adaptarse a la identidad de la marca.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>6. SEO On-Page</h4>
+              <h4>6. SEO (Optimización para Motores de Búsqueda)</h4>
               <ul>
-                <li>Títulos, meta descripciones, etiquetas alt y recursos.</li>
+                <li>Diseño de sitios web con prácticas de SEO en mente.</li>
+                <li>Optimización de elementos on-page como títulos, meta descripciones, y etiquetas alt para imágenes.</li>
+                <li>Optimización de imágenes y otros recursos.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>7. Landing Pages y Micrositios</h4>
+              <h4>7. Creación de Landing Pages y Micrositios</h4>
               <ul>
-                <li>Páginas para campañas, productos o eventos.</li>
+                <li>Diseño y desarrollo de páginas de destino específicas para campañas de marketing.</li>
+                <li>Creación de micrositios enfocados en productos o eventos específicos.</li>
               </ul>
             </div>
             <div class="role-item">
               <h4>8. Comercio Electrónico</h4>
               <ul>
-                <li>Tiendas en línea, carritos y pasarelas de pago.</li>
+                <li>Diseño de tiendas en línea.</li>
+                <li>Implementación de carritos de compra, pasarelas de pago y otras funcionalidades de e-commerce.</li>
               </ul>
             </div>
           </div>
@@ -623,21 +651,73 @@
           <h3>Web Master</h3>
           <div class="role-grid">
             <div class="role-item">
-              <h4>1-3. Desarrollo, Mantenimiento y Seguridad</h4>
+              <h4>1. Desarrollo y Diseño Web</h4>
               <ul>
-                <li>Actualizaciones, rendimiento, malware, plugins y respaldos.</li>
+                <li>Creación y diseño de sitios web.</li>
+                <li>Personalización de plantillas y temas.</li>
+                <li>Desarrollo de características específicas según las necesidades del cliente.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>4-6. SEO, Analítica e Integraciones</h4>
+              <h4>2. Mantenimiento del Sitio Web</h4>
               <ul>
-                <li>Keywords, link building, métricas, formularios y APIs.</li>
+                <li>Actualización de contenido regularmente.</li>
+                <li>Solución de problemas técnicos y errores.</li>
+                <li>Optimización del rendimiento del sitio.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>7-9. Soporte, E-Commerce y Escalabilidad</h4>
+              <h4>3. Seguridad del Sitio Web</h4>
               <ul>
-                <li>Capacitación CMS, inventarios, pagos y crecimiento.</li>
+                <li>Implementación de medidas de seguridad para proteger contra ataques y malware.</li>
+                <li>Monitoreo y actualización de software y plugins.</li>
+                <li>Realización de copias de seguridad regulares.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>4. Optimización para Motores de Búsqueda (SEO)</h4>
+              <ul>
+                <li>Investigación de palabras clave y optimización de contenido.</li>
+                <li>Mejora de la estructura del sitio y del código para SEO.</li>
+                <li>Creación de estrategias de link building.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>5. Analítica Web</h4>
+              <ul>
+                <li>Configuración y monitoreo de herramientas de analítica web.</li>
+                <li>Análisis de tráfico web, comportamiento de usuarios y otras métricas clave.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>6. Integración de Funcionalidades y Servicios</h4>
+              <ul>
+                <li>Implementación de formularios de contacto, sistemas de reservas, y otros plugins.</li>
+                <li>Integración con redes sociales y plataformas de terceros.</li>
+                <li>Desarrollo de funcionalidades personalizadas mediante programación.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>7. Asistencia Técnica y Soporte al Usuario</h4>
+              <ul>
+                <li>Responder a preguntas y problemas técnicos de los usuarios.</li>
+                <li>Proveer soporte continuo para mantener el sitio operativo.</li>
+                <li>Capacitación a los clientes sobre el uso del sistema de gestión de contenidos (CMS).</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>8. E-Commerce</h4>
+              <ul>
+                <li>Desarrollo y mantenimiento de tiendas en línea.</li>
+                <li>Configuración de pasarelas de pago y sistemas de gestión de inventario.</li>
+                <li>Optimización de la experiencia de compra del usuario.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>9. Adaptabilidad y Escalabilidad</h4>
+              <ul>
+                <li>Asegurar que el sitio sea responsive y funcione bien en dispositivos móviles.</li>
+                <li>Preparar el sitio para soportar incrementos de tráfico y nuevas funcionalidades en el futuro.</li>
               </ul>
             </div>
           </div>
@@ -647,15 +727,59 @@
           <h3>Community Manager</h3>
           <div class="role-grid">
             <div class="role-item">
-              <h4>1-3. Gestión, Comunidad y Analítica</h4>
+              <h4>1. Gestión de Redes Sociales</h4>
               <ul>
-                <li>Calendarios, respuestas, engagement y ajuste por datos.</li>
+                <li>Creación y publicación de contenido en redes sociales.</li>
+                <li>Programación de publicaciones y gestión del calendario de contenido.</li>
+                <li>Monitoreo de tendencias y temas relevantes para la marca.</li>
+                <li>Planificación y ejecución de campañas publicitarias en redes sociales.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>4-7. Crisis, PR, Atención y UGC</h4>
+              <h4>2. Interacción y Compromiso con la Comunidad</h4>
               <ul>
-                <li>Reputación, influencers, soporte y contenido de usuarios.</li>
+                <li>Responder a comentarios y mensajes directos.</li>
+                <li>Fomentar la conversación y el engagement con los seguidores.</li>
+                <li>Manejar situaciones de crisis y resolver conflictos con los usuarios.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>3. Monitoreo y Análisis</h4>
+              <ul>
+                <li>Uso de herramientas de analítica para medir el rendimiento de las campañas y publicaciones.</li>
+                <li>Ajuste de estrategias basadas en el análisis de datos.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>4. Gestión de Crisis</h4>
+              <ul>
+                <li>Identificación de potenciales crisis de reputación en redes sociales.</li>
+                <li>Desarrollo de planes de acción para mitigar el impacto de crisis.</li>
+                <li>Comunicación efectiva durante situaciones de crisis para proteger la imagen de la marca.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>5. Relaciones Públicas Online</h4>
+              <ul>
+                <li>Colaboración con influencers y líderes de opinión.</li>
+                <li>Gestión de colaboraciones y patrocinios.</li>
+                <li>Mantenimiento de relaciones positivas con bloggers, periodistas y otros actores relevantes en el ámbito digital.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>6. Atención al Cliente</h4>
+              <ul>
+                <li>Proveer soporte al cliente a través de redes sociales.</li>
+                <li>Resolver dudas, quejas y problemas de los usuarios.</li>
+                <li>Derivar consultas complejas al equipo correspondiente.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>7. Gestión de Contenidos Generados por Usuarios (UGC)</h4>
+              <ul>
+                <li>Fomentar y gestionar la creación de contenido por parte de los usuarios.</li>
+                <li>Moderar y curar contenido generado por la comunidad.</li>
+                <li>Implementar campañas que incentiven a los usuarios a participar activamente.</li>
               </ul>
             </div>
           </div>
@@ -665,21 +789,67 @@
           <h3>Marketing Digital</h3>
           <div class="role-grid">
             <div class="role-item">
-              <h4>1-3. Estrategia, Pauta y Contenidos</h4>
+              <h4>1. Desarrollo de Estrategias de Marketing Digital</h4>
               <ul>
-                <li>Segmentación, ROI en campañas y captación/retención.</li>
+                <li>Creación de planes de marketing digital.</li>
+                <li>Identificación de audiencia objetivo y segmentación de mercado.</li>
+                <li>Análisis de la competencia y establecimiento de posicionamiento digital.</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>4-6. Analítica, eCommerce e Influencers</h4>
+              <h4>2. Gestión de Campañas Publicitarias Online</h4>
               <ul>
-                <li>Reportes, checkout, afiliados y medición de alianzas.</li>
+                <li>Planificación y ejecución de campañas de publicidad en las diferentes plataformas digitales.</li>
+                <li>Optimización de campañas en tiempo real para maximizar el retorno de inversión (ROI).</li>
               </ul>
             </div>
             <div class="role-item">
-              <h4>7-9. Reputación, Afiliación y Capacitación</h4>
+              <h4>3. Marketing de Contenidos</h4>
               <ul>
-                <li>Reseñas, programas de socios y formación de equipos.</li>
+                <li>Creación y gestión de contenido relevante y de alta calidad.</li>
+                <li>Desarrollo de estrategias de marketing de contenido para atraer y retener a la audiencia.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>4. Analítica y Reportes</h4>
+              <ul>
+                <li>Uso de herramientas de analítica para medir el rendimiento de las campañas.</li>
+                <li>Análisis de datos para tomar decisiones basadas en información y ajustar estrategias.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>5. Gestión de eCommerce</h4>
+              <ul>
+                <li>Optimización de tiendas online.</li>
+                <li>Configuración y gestión de pasarelas de pago y procesos de checkout.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>6. Marketing de Influencers</h4>
+              <ul>
+                <li>Gestión de campañas de marketing con influencers.</li>
+                <li>Evaluación del impacto y retorno de inversión de las colaboraciones con influencers.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>7. Marketing de Afiliación</h4>
+              <ul>
+                <li>Desarrollo y gestión de programas de afiliados.</li>
+                <li>Monitoreo del rendimiento de los afiliados y ajuste de estrategias.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>8. Gestión de Reputación Online</h4>
+              <ul>
+                <li>Monitoreo y gestión de la reputación de la marca en línea.</li>
+                <li>Respuesta a comentarios y reseñas en diversas plataformas.</li>
+              </ul>
+            </div>
+            <div class="role-item">
+              <h4>9. Formación y Capacitación</h4>
+              <ul>
+                <li>Capacitación del equipo sobre herramientas y estrategias de marketing digital.</li>
+                <li>Mantener al equipo actualizado sobre las últimas tendencias y tecnologías en marketing digital.</li>
               </ul>
             </div>
           </div>
